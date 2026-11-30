@@ -26,8 +26,13 @@ python3 -m http.server 8765
 # abre http://localhost:8765
 ```
 
+**Dirección publicada:** https://mis-cuentas-three-black.vercel.app (proyecto `mis-cuentas` en Vercel,
+plan gratuito Hobby). La página es pública, pero no contiene datos: los tuyos viven solo en tu teléfono.
+
 Para usarla en el celular hay que publicar la carpeta `web/` en una dirección `https://`
-(GitHub Pages, Vercel, Netlify…). El modo sin internet y la instalación solo funcionan con `https`.
+(Vercel, GitHub Pages, Netlify…). El modo sin internet y la instalación solo funcionan con `https`.
+El proyecto de Vercel no está conectado a Git: si cambias algo en `web/`, hay que volver a publicar
+la carpeta (por ejemplo con `npx vercel --prod` dentro de `mis-cuentas/web`, o pidiéndoselo a Claude).
 
 Instalar en el celular:
 - **iPhone (Safari):** Compartir → Agregar a pantalla de inicio.
